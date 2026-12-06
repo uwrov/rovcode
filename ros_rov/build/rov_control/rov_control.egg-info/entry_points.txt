@@ -1,0 +1,3 @@
+[console_scripts]
+control_node = rov_control.control_node:main
+

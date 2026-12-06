@@ -1,0 +1,14 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rov_msgs/msg/PinPwm.msg
+// generated code does not contain a copyright notice
+
+
+module rov_msgs {
+  module msg {
+    struct PinPwm {
+      uint8 number;
+
+      uint16 value;
+    };
+  };
+};

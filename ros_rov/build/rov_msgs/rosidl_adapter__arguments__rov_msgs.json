@@ -1,0 +1,7 @@
+{
+  "package_name": "rov_msgs",
+  "non_idl_tuples": [
+    "/home/krisr/rovcode/ros_rov/src/rov_msgs:msg/PinPwm.msg",
+    "/home/krisr/rovcode/ros_rov/src/rov_msgs:msg/PinPwms.msg"
+  ]
+}

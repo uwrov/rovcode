@@ -18,9 +18,10 @@ class CamNode(Node):
         self.declare_parameter('best_effort', False)
 
         src = self.get_parameter('source').value
+        print(src)
         if str(src).isdigit():
             src = int(src)
-        self.cap = cv2.VideoCapture(src)
+        self.cap = cv2.VideoCapture(0)
         if not self.cap.isOpened():
             self.get_logger().error(f'Could not open {src}')
         else:
@@ -39,6 +40,7 @@ class CamNode(Node):
         self.read_ok = 0
         self.read_fail = 0
         self.published = 0
+        self.src = src
         self.running = True
         self.thread = threading.Thread(target=self.reader, daemon=True)
         self.thread.start()
@@ -72,7 +74,7 @@ class CamNode(Node):
 
     def report(self):
         self.get_logger().info(
-            f'frames read={self.read_ok} read failures={self.read_fail} published={self.published}')
+            f'frames read={self.read_ok} read failures={self.read_fail} published={self.published} src={self.src}')
 
 
 def main():
