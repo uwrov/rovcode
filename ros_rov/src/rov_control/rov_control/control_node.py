@@ -46,9 +46,10 @@ class ControlNode(Node):
         self.get_logger().info('control node started')
 
     def on_cmd(self, msg):
+        # ROS: x forward, y left, z up.  CAD: x left, y back, z up.
         self.cmd = np.array([
-            msg.linear.x, msg.linear.y, msg.linear.z,
-            msg.angular.x, msg.angular.y, msg.angular.z,
+            msg.linear.y, -msg.linear.x, msg.linear.z,
+            msg.angular.y, -msg.angular.x, msg.angular.z,
         ])
         self.cmd_time = self.get_clock().now()
 
