@@ -6,6 +6,8 @@ __pycache__/
 *.pyd
 .Python
 *.so
-*.mp4build/
+*.mp4
+
+build/
 install/
 log/

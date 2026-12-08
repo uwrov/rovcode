@@ -1,3 +1,0 @@
-[console_scripts]
-cam_node = rov_cameras.cam_node:main
-
